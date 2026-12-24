@@ -1,0 +1,10 @@
+# cloud-journey
+
+My learning log for getting into cloud.
+
+## Goals
+- Learn core cloud concepts
+- Be an expert
+
+## Log
+Day 1: Set up Git and SSH, created this repo.
