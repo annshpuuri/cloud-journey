@@ -5,3 +5,4 @@ echo "all arguments passed: $@"
 for item in "$@"; do
 echo "Items: $item"
 done
+abcd
